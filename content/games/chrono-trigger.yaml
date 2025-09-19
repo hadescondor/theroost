@@ -1,0 +1,13 @@
+---
+title: "Chrono Trigger"
+type: "game"
+developer: "Square"
+platform: ["SNES"]
+release_year: 1995
+genre: ["jrpg","sci-fi"]
+rating: 5
+cover: "/images/chrono-trigger.png"
+tags: ["classic","time-travel"]
+notes: >
+    Tight combat, unforgettable soundtrack — a blueprint for JRPGs that still holds up.
+---

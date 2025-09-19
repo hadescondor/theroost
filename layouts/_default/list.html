@@ -1,0 +1,40 @@
+{{ define "main" }}
+<main class="homepage">
+  <h1>My Media Catalog</h1>
+  <p>Browse by category:</p>
+  <div class="grid">
+    <a class="card" href="/anime/">Anime</a>
+    <a class="card" href="/movies/">Movies</a>
+    <a class="card" href="/manga/">Manga</a>
+    <a class="card" href="/novels/">Novels</a>
+    <a class="card" href="/games/">Games</a>
+    <a class="card" href="/albums/">Albums</a>
+  </div>
+</main>
+
+<style>
+.homepage {
+  text-align: center;
+  margin-top: 2rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.card {
+  display: block;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: var(--content-bg);
+  text-decoration: none;
+  color: var(--content-text);
+  font-weight: bold;
+  box-shadow: var(--shadow);
+}
+.card:hover {
+  background: var(--content-bg-hover);
+}
+</style>
+{{ end }}

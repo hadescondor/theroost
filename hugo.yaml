@@ -2,3 +2,44 @@ baseURL: https://example.org/
 languageCode: en-us
 title: The Roost
 theme: ["PaperMod"]
+
+taxonomies:
+  genre: "genres"
+  creator: "creators"
+  year: "years"
+  medium: "media"
+
+params:
+  description: "A personal catalog of my favorite media — films, anime, manga, books, games, and music."
+  homeInfoParams:
+    Title: "Welcome to My Media Catalog"
+    Content: >
+      Browse through movies, anime, manga, novels, games, and albums I've enjoyed.  
+      Each entry has cover art, details, and my thoughts.
+
+menu:
+  main:
+    - identifier: anime
+      name: Anime
+      url: /anime/
+      weight: 1
+    - identifier: movies
+      name: Movies
+      url: /movies/
+      weight: 2
+    - identifier: manga
+      name: Manga
+      url: /manga/
+      weight: 3
+    - identifier: novels
+      name: Novels
+      url: /novels/
+      weight: 4
+    - identifier: games
+      name: Games
+      url: /games/
+      weight: 5
+    - identifier: albums
+      name: Albums
+      url: /albums/
+      weight: 6

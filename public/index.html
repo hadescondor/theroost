@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>The Roost</title>
 
-<meta name="description" content="">
+<meta name="description" content="A personal catalog of my favorite media — films, anime, manga, books, games, and music.">
 <meta name="author" content="">
 <link rel="canonical" href="http://localhost:1313/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.08f7d74f0ada0f975d29ae436285b61ed7a719d05f350cb888d00341642995a2.css" integrity="sha256-CPfXTwraD5ddKa5DYoW2HtenGdBfNQy4iNADQWQplaI=" rel="preload stylesheet" as="style">
@@ -100,10 +100,79 @@
             </div>
         </div>
         <ul id="menu">
+            <li>
+                <a href="http://localhost:1313/anime/" title="Anime">
+                    <span>Anime</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/movies/" title="Movies">
+                    <span>Movies</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/manga/" title="Manga">
+                    <span>Manga</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/novels/" title="Novels">
+                    <span>Novels</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/games/" title="Games">
+                    <span>Games</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/albums/" title="Albums">
+                    <span>Albums</span>
+                </a>
+            </li>
         </ul>
     </nav>
 </header>
-<main class="main"> 
+<main class="main">
+<main class="homepage">
+  <h1>My Media Catalog</h1>
+  <p>Browse by category:</p>
+  <div class="grid">
+    <a class="card" href="/anime/">Anime</a>
+    <a class="card" href="/movies/">Movies</a>
+    <a class="card" href="/manga/">Manga</a>
+    <a class="card" href="/novels/">Novels</a>
+    <a class="card" href="/games/">Games</a>
+    <a class="card" href="/albums/">Albums</a>
+  </div>
+</main>
+
+<style>
+.homepage {
+  text-align: center;
+  margin-top: 2rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.card {
+  display: block;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: var(--content-bg);
+  text-decoration: none;
+  color: var(--content-text);
+  font-weight: bold;
+  box-shadow: var(--shadow);
+}
+.card:hover {
+  background: var(--content-bg-hover);
+}
+</style>
+
     </main>
     
 <footer class="footer">
